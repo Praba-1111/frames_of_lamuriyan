@@ -77,10 +77,10 @@
     {
       id: 7,
       src: "photohraphs/Anaikatti_Hill.jpeg",
-      title: "Between Sun and Clouds",
-      bracket: "[ Anaikatti Hills • Landscape ]",
-      quote: "Changing light made the familiar hills feel calm, dramatic, and beautifully alive.",
-      story: "The hills of Anaikatti looked different in the soft evening light, with the sun slowly moving behind the clouds. Around 4:30 PM, the gentle sunlight touched the hills while the clouds added depth and mood to the scene. I captured this moment where the changing light made the familiar hills feel calm, dramatic, and beautifully alive."
+      title: "A Monument Through Time",
+      bracket: "[ India Gate • Architecture & Travel ]",
+      quote: "Some monuments don't just stand in history; they become a part of it.",
+      story: "Standing tall against the open sky, India Gate carries a beauty that goes beyond its grand architecture. The surrounding atmosphere, changing light, and endless movement of people create a scene where history meets everyday life. I captured this frame to preserve the timeless charm of a landmark that holds countless memories."
     },
     {
       id: 8,
