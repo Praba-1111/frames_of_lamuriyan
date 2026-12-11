@@ -76,7 +76,7 @@
     },
     {
       id: 7,
-      src: "photohraphs/Anaikatti_Hill.jpeg",
+      src: "photohraphs/indai_gate.jpeg",
       title: "A Monument Through Time",
       bracket: "[ India Gate • Architecture & Travel ]",
       quote: "Some monuments don't just stand in history; they become a part of it.",
